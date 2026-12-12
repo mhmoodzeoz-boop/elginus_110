@@ -1,0 +1,1882 @@
+{
+  "tickets": [
+    {
+      "id": "tkt_mx7sldao_skl6o0",
+      "ticketNumber": "ELG-1051",
+      "customerName": "سيد رجب",
+      "customerPhone": "",
+      "deviceType": "لابتوب",
+      "model": "توشيبا",
+      "accessories": "",
+      "issue": "منافذ usb معطله",
+      "cost": 0,
+      "status": "في الانتظار",
+      "technician": "احمد شريف",
+      "warrantyDays": 30,
+      "postedToIncome": false,
+      "notes": "",
+      "date": "2026-12-03",
+      "createdAt": 1796316716688
+    },
+    {
+      "id": "tkt_mx6rfh79_qww5oz",
+      "ticketNumber": "ELG-1050",
+      "customerName": "سيف",
+      "customerPhone": "01156894876",
+      "deviceType": "لابتوب",
+      "model": "",
+      "accessories": "",
+      "issue": "صيانه",
+      "cost": 1200,
+      "status": "جاهز للتسليم",
+      "technician": "احمد شريف",
+      "warrantyDays": 30,
+      "postedToIncome": false,
+      "notes": "",
+      "date": "2026-12-03",
+      "createdAt": 1796254296021
+    },
+    {
+      "id": "tkt_mx6pqcp0_ofcu3o",
+      "ticketNumber": "ELG-1049",
+      "customerName": "سما",
+      "customerPhone": "",
+      "deviceType": "لابتوب",
+      "model": "ديل",
+      "accessories": "",
+      "issue": "نسخه 7 + كابل باور لابتوب",
+      "cost": 140,
+      "status": "تم التسليم",
+      "technician": "محمود حازم",
+      "warrantyDays": 30,
+      "postedToIncome": true,
+      "notes": "",
+      "date": "2026-12-03",
+      "createdAt": 1796251444164
+    },
+    {
+      "id": "tkt_mx6pnns3_65zivj",
+      "ticketNumber": "ELG-1048",
+      "customerName": "حاتم",
+      "customerPhone": "",
+      "deviceType": "هرد",
+      "model": "اتش اتش دي",
+      "accessories": "",
+      "issue": "اكسترنل",
+      "cost": 0,
+      "status": "في الانتظار",
+      "technician": "",
+      "warrantyDays": 30,
+      "postedToIncome": false,
+      "notes": "",
+      "date": "2026-12-03",
+      "createdAt": 1796251318563
+    },
+    {
+      "id": "tkt_mx6pmyii_obwkfs",
+      "ticketNumber": "ELG-1047",
+      "customerName": "شادي",
+      "customerPhone": "",
+      "deviceType": "هرد",
+      "model": "اتش اتش دي",
+      "accessories": "",
+      "issue": "اكسترنل",
+      "cost": 0,
+      "status": "في الانتظار",
+      "technician": "احمد شريف",
+      "warrantyDays": 30,
+      "postedToIncome": false,
+      "notes": "",
+      "date": "2026-12-03",
+      "createdAt": 1796251285818
+    },
+    {
+      "id": "tkt_mx6dr6ei_m5joht",
+      "ticketNumber": "ELG-1045",
+      "customerName": "بدر",
+      "customerPhone": "",
+      "deviceType": "لابتوب",
+      "model": "ديل",
+      "accessories": "",
+      "issue": "قاطع فلاته",
+      "cost": 0,
+      "status": "في الانتظار",
+      "technician": "",
+      "warrantyDays": 30,
+      "postedToIncome": false,
+      "notes": "",
+      "date": "2026-12-02",
+      "createdAt": 1796231327274
+    },
+    {
+      "id": "tkt_mx6dqgmz_eml1gd",
+      "ticketNumber": "ELG-1044",
+      "customerName": "سامح محمد",
+      "customerPhone": "01001249317",
+      "deviceType": "لابتوب",
+      "model": "اتش بي",
+      "accessories": "",
+      "issue": "نسخه\nبطاريه\nحجر بايوث",
+      "cost": 400,
+      "status": "تم التسليم",
+      "technician": "محمود حازم",
+      "warrantyDays": 30,
+      "postedToIncome": true,
+      "notes": "",
+      "date": "2026-12-02",
+      "createdAt": 1796231293883
+    },
+    {
+      "id": "tkt_mx3h7sdr_xicabc",
+      "ticketNumber": "ELG-1043",
+      "customerName": "بيبو",
+      "customerPhone": "01103892157",
+      "deviceType": "لابتوب",
+      "model": "توشيبا",
+      "accessories": "",
+      "issue": "عطل",
+      "cost": 0,
+      "status": "في الانتظار",
+      "technician": "احمد شريف",
+      "warrantyDays": 30,
+      "postedToIncome": false,
+      "notes": "",
+      "date": "2026-11-30",
+      "createdAt": 1796055742575,
+      "rejected": true,
+      "rejectedReason": "عدم توفر قطعة الغيار",
+      "rejectedDate": "2026-11-30",
+      "returnedToCustomer": false
+    },
+    {
+      "id": "tkt_mx3cfbsq_eu7xos",
+      "ticketNumber": "ELG-1042",
+      "customerName": "هاجر",
+      "customerPhone": "",
+      "deviceType": "لابتوب",
+      "model": "اتش بي",
+      "accessories": "",
+      "issue": "شحن بايوث",
+      "cost": 700,
+      "status": "جاهز للتسليم",
+      "technician": "احمد شريف",
+      "warrantyDays": 30,
+      "postedToIncome": true,
+      "notes": "",
+      "date": "2026-11-30",
+      "createdAt": 1796047696250
+    },
+    {
+      "id": "tkt_mx3bmpnl_zmqqjn",
+      "ticketNumber": "ELG-1041",
+      "customerName": "احمد",
+      "customerPhone": "",
+      "deviceType": "لابتوب",
+      "model": "اتش بي",
+      "accessories": "",
+      "issue": "عربون 1350",
+      "cost": 0,
+      "status": "في الانتظار",
+      "technician": "احمد شريف",
+      "warrantyDays": 30,
+      "postedToIncome": false,
+      "notes": "",
+      "date": "2026-11-30",
+      "createdAt": 1796046361185,
+      "rejected": true,
+      "rejectedReason": "رفض صيانة بدون سبب محدد",
+      "rejectedDate": "2026-12-02",
+      "returnedToCustomer": false
+    },
+    {
+      "id": "tkt_mx35xnty_hpxp8b",
+      "ticketNumber": "ELG-1040",
+      "customerName": "ام ياسين",
+      "customerPhone": "",
+      "deviceType": "كيسه",
+      "model": "ليمود",
+      "accessories": "",
+      "issue": "رامه بوسسر نسخه",
+      "cost": 550,
+      "status": "تم التسليم",
+      "technician": "احمد شريف",
+      "warrantyDays": 30,
+      "postedToIncome": true,
+      "notes": "",
+      "date": "2026-11-29",
+      "createdAt": 1796036794342
+    },
+    {
+      "id": "tkt_mx35uwva_0fbjpi",
+      "ticketNumber": "ELG-1039",
+      "customerName": "محمد",
+      "customerPhone": "",
+      "deviceType": "لابتوب",
+      "model": "ديل",
+      "accessories": "",
+      "issue": "تصليح",
+      "cost": 1950,
+      "status": "تم التسليم",
+      "technician": "",
+      "warrantyDays": 30,
+      "postedToIncome": true,
+      "notes": "",
+      "date": "2026-11-29",
+      "createdAt": 1796036666086
+    },
+    {
+      "id": "tkt_mx2bmexo_t5pmw3",
+      "ticketNumber": "ELG-1038",
+      "customerName": "محمد",
+      "customerPhone": "",
+      "deviceType": "لابتوب",
+      "model": "اتش بي",
+      "accessories": "",
+      "issue": "لاب",
+      "cost": 1300,
+      "status": "تم التسليم",
+      "technician": "احمد شريف",
+      "warrantyDays": 30,
+      "postedToIncome": true,
+      "notes": "",
+      "date": "2026-11-29",
+      "createdAt": 1795985881116
+    },
+    {
+      "id": "tkt_mx0vjmsx_hdkapp",
+      "ticketNumber": "ELG-1037",
+      "customerName": "احمد",
+      "customerPhone": "",
+      "deviceType": "كيسه",
+      "model": "اتش بي",
+      "accessories": "",
+      "issue": "هرد + رام + دراع + العاب لا+ كبلات",
+      "cost": 1700,
+      "status": "تم التسليم",
+      "technician": "محمود حازم",
+      "warrantyDays": 30,
+      "postedToIncome": true,
+      "notes": "",
+      "date": "2026-11-28",
+      "createdAt": 1795898411313
+    },
+    {
+      "id": "tkt_mx0qn955_ziwi7c",
+      "ticketNumber": "ELG-1036",
+      "customerName": "كرولز",
+      "customerPhone": "011298516",
+      "deviceType": "لابتوب",
+      "model": "اتش بي",
+      "accessories": "",
+      "issue": "نسخه",
+      "cost": 250,
+      "status": "تم التسليم",
+      "technician": "محمود حازم",
+      "warrantyDays": 30,
+      "postedToIncome": true,
+      "notes": "",
+      "date": "2026-11-28",
+      "createdAt": 1795890182153
+    },
+    {
+      "id": "tkt_mx0pepz7_r1v8qi",
+      "ticketNumber": "ELG-1034",
+      "customerName": "هنادي عبدالله",
+      "customerPhone": "",
+      "deviceType": "لابتوب",
+      "model": "اتش بي",
+      "accessories": "",
+      "issue": "اوفيس",
+      "cost": 45,
+      "status": "تم التسليم",
+      "technician": "محمود حازم",
+      "warrantyDays": 30,
+      "postedToIncome": true,
+      "notes": "",
+      "date": "2026-11-28",
+      "createdAt": 1795888104451
+    },
+    {
+      "id": "tkt_mx0o5tbq_fnbpnw",
+      "ticketNumber": "ELG-1033",
+      "customerName": "حسام محمد",
+      "customerPhone": "015558287044",
+      "deviceType": "لابتوب",
+      "model": "ديل",
+      "accessories": "",
+      "issue": "هرد",
+      "cost": 1250,
+      "status": "تم التسليم",
+      "technician": "احمد شريف",
+      "warrantyDays": 30,
+      "postedToIncome": true,
+      "notes": "",
+      "date": "2026-11-28",
+      "createdAt": 1795886009270
+    },
+    {
+      "id": "tkt_mx0nc8tu_i2jmt0",
+      "ticketNumber": "ELG-1032",
+      "customerName": "محمد",
+      "customerPhone": "",
+      "deviceType": "شاشا سيستم",
+      "model": "اسير",
+      "accessories": "",
+      "issue": "هرد",
+      "cost": 250,
+      "status": "تم التسليم",
+      "technician": "محمود حازم",
+      "warrantyDays": 30,
+      "postedToIncome": true,
+      "notes": "",
+      "date": "2026-11-28",
+      "createdAt": 1795884629682
+    },
+    {
+      "id": "tkt_mx0nasv7_my78dx",
+      "ticketNumber": "ELG-1031",
+      "customerName": "حماصه",
+      "customerPhone": "",
+      "deviceType": "لابتوب",
+      "model": "لينوفو",
+      "accessories": "",
+      "issue": "بطاريه",
+      "cost": 0,
+      "status": "في الانتظار",
+      "technician": "احمد شريف",
+      "warrantyDays": 30,
+      "postedToIncome": false,
+      "notes": "",
+      "date": "2026-11-28",
+      "createdAt": 1795884562339,
+      "rejected": true,
+      "rejectedReason": "رفض صيانة بدون سبب محدد",
+      "rejectedDate": "2026-12-02",
+      "returnedToCustomer": false
+    },
+    {
+      "id": "tkt_mwxvz6w9_3ec10i",
+      "ticketNumber": "ELG-1030",
+      "customerName": "شيماء",
+      "customerPhone": "01090037395",
+      "deviceType": "لابتوب",
+      "model": "اتش بي",
+      "accessories": "شاحن + كابل شاحن",
+      "issue": "نسخه ويندوز 7",
+      "cost": 75,
+      "status": "تم التسليم",
+      "technician": "محمود حازم",
+      "warrantyDays": 30,
+      "postedToIncome": true,
+      "notes": "",
+      "date": "2026-11-26",
+      "createdAt": 1795717738665
+    },
+    {
+      "id": "tkt_mwxvl98c_c5yior",
+      "ticketNumber": "ELG-1029",
+      "customerName": "دكتور محمد",
+      "customerPhone": "",
+      "deviceType": "كيسه",
+      "model": "اتش بي",
+      "accessories": "بدون",
+      "issue": "اتنين كبسه باور + نسخه",
+      "cost": 750,
+      "status": "تم التسليم",
+      "technician": "احمد شريف",
+      "warrantyDays": 30,
+      "postedToIncome": true,
+      "notes": "",
+      "date": "2026-11-26",
+      "createdAt": 1795717088508
+    },
+    {
+      "id": "tkt_mwxsjv99_p9gfry",
+      "ticketNumber": "ELG-1028",
+      "customerName": "عبدالله",
+      "customerPhone": "01116096490",
+      "deviceType": "لابتوب",
+      "model": "اتش بي",
+      "accessories": "",
+      "issue": "عربون باقي 4300",
+      "cost": 4300,
+      "status": "تم التسليم",
+      "technician": "",
+      "warrantyDays": 30,
+      "postedToIncome": true,
+      "notes": "",
+      "date": "2026-11-26",
+      "createdAt": 1795711984894
+    },
+    {
+      "id": "tkt_mwx4llxu_pyff0f",
+      "ticketNumber": "ELG-1027",
+      "customerName": "حمدي سيد",
+      "customerPhone": "01159629984",
+      "deviceType": "لابتوب",
+      "model": "اتش بي",
+      "accessories": "بدون",
+      "issue": "نسخه ويندوز 7",
+      "cost": 150,
+      "status": "تم التسليم",
+      "technician": "مهندس محمود حازم",
+      "warrantyDays": 30,
+      "postedToIncome": true,
+      "notes": "",
+      "date": "2026-11-26",
+      "createdAt": 1795671755346
+    },
+    {
+      "id": "tkt_mwwq6h89_2g1owi",
+      "ticketNumber": "ELG-1026",
+      "customerName": "حاتم دبور",
+      "customerPhone": "",
+      "deviceType": "لابتوب",
+      "model": "لينوفو",
+      "issue": "تصليح",
+      "cost": 800,
+      "status": "تم التسليم",
+      "postedToIncome": true,
+      "notes": "",
+      "date": "2026-11-26",
+      "createdAt": 1795647534778,
+      "accessories": "",
+      "technician": "احمد شريف",
+      "warrantyDays": 30
+    },
+    {
+      "id": "tkt_mwweutl2_ehf4as",
+      "ticketNumber": "ELG-1025",
+      "customerName": "فهد محمد سعيد",
+      "customerPhone": "",
+      "deviceType": "لابتوب",
+      "model": "اتش بي",
+      "issue": "كيبورد",
+      "cost": 1200,
+      "status": "تم التسليم",
+      "postedToIncome": true,
+      "notes": "",
+      "date": "2026-11-25",
+      "createdAt": 1795628515142
+    },
+    {
+      "id": "tkt_mwwejt3v_aprvw9",
+      "ticketNumber": "ELG-1024",
+      "customerName": "محمد سعد",
+      "customerPhone": "01151683346",
+      "deviceType": "لابتوب",
+      "model": "اتش بي",
+      "issue": "جاهز",
+      "cost": 1200,
+      "status": "جاهز للتسليم",
+      "postedToIncome": false,
+      "notes": "",
+      "date": "2026-11-25",
+      "createdAt": 1795628001307
+    },
+    {
+      "id": "tkt_mwwehrtw_vjztp4",
+      "ticketNumber": "ELG-1023",
+      "customerName": "ابو عز",
+      "customerPhone": "01000053597",
+      "deviceType": "لابتوب",
+      "model": "اسير",
+      "issue": "كارت شاشا",
+      "cost": 0,
+      "status": "في الانتظار",
+      "postedToIncome": false,
+      "notes": "",
+      "date": "2026-11-25",
+      "createdAt": 1795627906340,
+      "rejected": true,
+      "rejectedReason": "تلف بالبوردة / غير قابل للإصلاح",
+      "rejectedDate": "2026-11-26",
+      "returnedToCustomer": false
+    },
+    {
+      "id": "tkt_mwweeqn1_8gnd93",
+      "ticketNumber": "ELG-1022",
+      "customerName": "سامن صلاح",
+      "customerPhone": "",
+      "deviceType": "لابتوب",
+      "model": "اتش بي",
+      "issue": "عايز هرد",
+      "cost": 650,
+      "status": "في الانتظار",
+      "postedToIncome": false,
+      "notes": "",
+      "date": "2026-11-25",
+      "createdAt": 1795627764830
+    },
+    {
+      "id": "tkt_mwweb3pw_bya8nn",
+      "ticketNumber": "ELG-1021",
+      "customerName": "جوست",
+      "customerPhone": "",
+      "deviceType": "لابتوب",
+      "model": "ديل",
+      "issue": "رفض",
+      "cost": 0,
+      "status": "في الانتظار",
+      "postedToIncome": false,
+      "notes": "",
+      "date": "2026-11-25",
+      "createdAt": 1795627595156,
+      "rejected": true,
+      "rejectedReason": "رفض صيانة بدون سبب محدد",
+      "rejectedDate": "2026-11-25",
+      "returnedToCustomer": false
+    },
+    {
+      "id": "tkt_mwwea28c_0kb58e",
+      "ticketNumber": "ELG-1020",
+      "customerName": "مظاهر",
+      "customerPhone": "",
+      "deviceType": "لابتوب",
+      "model": "اسوس",
+      "issue": "صيانه",
+      "cost": 0,
+      "status": "في الانتظار",
+      "postedToIncome": false,
+      "notes": "",
+      "date": "2026-11-25",
+      "createdAt": 1795627546572
+    },
+    {
+      "id": "tkt_mwwe9cds_tak5wh",
+      "ticketNumber": "ELG-1019",
+      "customerName": "دكتور نعمان",
+      "customerPhone": "",
+      "deviceType": "لابتوب",
+      "model": "لينوفو",
+      "issue": "بيسخن و يقفل",
+      "cost": 0,
+      "status": "في الانتظار",
+      "postedToIncome": false,
+      "notes": "",
+      "date": "2026-11-25",
+      "createdAt": 1795627513072
+    },
+    {
+      "id": "tkt_mwwe8iwr_yqk0xy",
+      "ticketNumber": "ELG-1018",
+      "customerName": "محمد اسكندريه",
+      "customerPhone": "",
+      "deviceType": "لابتوب",
+      "model": "اتش بي",
+      "issue": "تبديل لاب",
+      "cost": 1000,
+      "status": "جاهز للتسليم",
+      "postedToIncome": false,
+      "notes": "",
+      "date": "2026-11-25",
+      "createdAt": 1795627474875
+    },
+    {
+      "id": "tkt_mwwe4noy_jq289t",
+      "ticketNumber": "ELG-1017",
+      "customerName": "مصطفي حليم",
+      "customerPhone": "",
+      "deviceType": "لابتوب",
+      "model": "ايسر",
+      "issue": "لا نعلم",
+      "cost": 0,
+      "status": "في الانتظار",
+      "postedToIncome": false,
+      "notes": "",
+      "date": "2026-11-25",
+      "createdAt": 1795627294451
+    },
+    {
+      "id": "tkt_mwwe45nh_3ndu2b",
+      "ticketNumber": "ELG-1016",
+      "customerName": "استاذ صبري",
+      "customerPhone": "",
+      "deviceType": "لابتوب",
+      "model": "اتش بي",
+      "issue": "خلصان",
+      "cost": 1700,
+      "status": "جاهز للتسليم",
+      "postedToIncome": false,
+      "notes": "",
+      "date": "2026-11-25",
+      "createdAt": 1795627271069
+    },
+    {
+      "id": "tkt_mwwe2wsc_yaftyc",
+      "ticketNumber": "ELG-1015",
+      "customerName": "سامح سيد",
+      "customerPhone": "",
+      "deviceType": "لابتوب",
+      "model": "ديل",
+      "issue": "بورده",
+      "cost": 0,
+      "status": "في الانتظار",
+      "postedToIncome": false,
+      "notes": "",
+      "date": "2026-11-25",
+      "createdAt": 1795627212924
+    },
+    {
+      "id": "tkt_mwwdzz5c_ejo4s0",
+      "ticketNumber": "ELG-1014",
+      "customerName": "حج رمزي",
+      "customerPhone": "",
+      "deviceType": "لابتوب",
+      "model": "سوني",
+      "issue": "نسخه",
+      "cost": 0,
+      "status": "جاهز للتسليم",
+      "postedToIncome": false,
+      "notes": "",
+      "date": "2026-11-25",
+      "createdAt": 1795627076016
+    },
+    {
+      "id": "tkt_mwwdzedz_ju4zbs",
+      "ticketNumber": "ELG-1013",
+      "customerName": "محمد جوست",
+      "customerPhone": "",
+      "deviceType": "لابتوب",
+      "model": "ديل",
+      "issue": "بطاريه + جهاز",
+      "cost": 1800,
+      "status": "جاهز للتسليم",
+      "postedToIncome": false,
+      "notes": "",
+      "date": "2026-11-25",
+      "createdAt": 1795627049111,
+      "rejected": true,
+      "rejectedReason": "رفض صيانة بدون سبب محدد",
+      "rejectedDate": "2026-12-02",
+      "returnedToCustomer": false
+    },
+    {
+      "id": "tkt_mwv7jvon_zgv5gf",
+      "ticketNumber": "ELG-1008",
+      "customerName": "محمد سوداني",
+      "customerPhone": "",
+      "deviceType": "لابتوب + بورده-",
+      "model": "اتش بي",
+      "issue": "بورده + نسخه",
+      "cost": 1450,
+      "status": "تم التسليم",
+      "postedToIncome": true,
+      "notes": "",
+      "date": "2026-11-24",
+      "createdAt": 1795555781159
+    },
+    {
+      "id": "tkt_mwv6cwos_lxa8fi",
+      "ticketNumber": "ELG-1007",
+      "customerName": "احمد محسن",
+      "customerPhone": "01033026370",
+      "deviceType": "لابتوب",
+      "model": "لينوفو",
+      "issue": "باور",
+      "cost": 0,
+      "status": "في الانتظار",
+      "postedToIncome": false,
+      "notes": "",
+      "date": "2026-11-24",
+      "createdAt": 1795553776253,
+      "rejected": true,
+      "rejectedReason": "تلف بالبوردة / غير قابل للإصلاح",
+      "rejectedDate": "2026-11-26",
+      "returnedToCustomer": false
+    },
+    {
+      "id": "tkt_mwv5afwk_wo3tok",
+      "ticketNumber": "ELG-1006",
+      "customerName": "محمود قاضي",
+      "customerPhone": "",
+      "deviceType": "كيسه",
+      "model": "ديل",
+      "issue": "نسخه + حجره",
+      "cost": 100,
+      "status": "تم التسليم",
+      "postedToIncome": true,
+      "notes": "",
+      "date": "2026-11-24",
+      "createdAt": 1795551981575
+    },
+    {
+      "id": "tkt_mwv4cwis_l6gno4",
+      "ticketNumber": "ELG-1005",
+      "customerName": "احمد جسار",
+      "customerPhone": "0123456789",
+      "deviceType": "لابتوب",
+      "model": "ديل",
+      "issue": "دايره شحن",
+      "cost": 1000,
+      "status": "تم التسليم",
+      "postedToIncome": true,
+      "notes": "",
+      "date": "2026-11-24",
+      "createdAt": 1795550416804
+    },
+    {
+      "id": "tkt_mwux9ybh_gp0a32",
+      "ticketNumber": "ELG-1003",
+      "customerName": "حسين محمود",
+      "deviceType": "كيسه",
+      "model": "اتش بي",
+      "issue": "حجره",
+      "cost": 230,
+      "status": "تم التسليم",
+      "notes": "",
+      "date": "2026-11-24",
+      "createdAt": 1795538521854,
+      "postedToIncome": true
+    },
+    {
+      "id": "tkt_mwurq1k5_4syoo4",
+      "ticketNumber": "ELG-1002",
+      "customerName": "دكتوره اسماء",
+      "customerPhone": "01113799450",
+      "deviceType": "لابتوب",
+      "model": "ديل",
+      "issue": "تصليح ف بورده",
+      "cost": 650,
+      "status": "تم التسليم",
+      "postedToIncome": true,
+      "notes": "",
+      "date": "2026-11-24",
+      "createdAt": 1795529194853
+    },
+    {
+      "id": "tkt_mwurlin4_ygguij",
+      "ticketNumber": "ELG-1001",
+      "customerName": "محمد طارق",
+      "customerPhone": "0111826179892",
+      "deviceType": "كيسه",
+      "model": "لينوفو",
+      "issue": "حجره وقت و تاريخ",
+      "cost": 150,
+      "status": "تم التسليم",
+      "postedToIncome": true,
+      "notes": "",
+      "date": "2026-11-24",
+      "createdAt": 1795528983714
+    }
+  ],
+  "tasks": [],
+  "warehouses": [
+    {
+      "id": "wh_mx3hvhqp_9va8fg",
+      "name": "سعيد",
+      "phone": "",
+      "location": "",
+      "openingBalance": 0,
+      "notes": "",
+      "createdAt": 1796056848530
+    },
+    {
+      "id": "wh_mwwlucfk_rml4bk",
+      "name": "هاني ايد",
+      "phone": "",
+      "location": "ف شارع اربعتشر",
+      "openingBalance": 0,
+      "notes": "",
+      "createdAt": 1795640250224
+    },
+    {
+      "id": "wh_mwwm23cd_lse3pp",
+      "name": "ندي",
+      "phone": "",
+      "location": "اخر شارع",
+      "openingBalance": 0,
+      "notes": "",
+      "createdAt": 1795640611693
+    }
+  ],
+  "warehouseTxs": [
+    {
+      "id": "wtx_mx4sy6dr_sahsvq",
+      "warehouseId": "wh_mwwm23cd_lse3pp",
+      "type": "given_to",
+      "itemName": "هرد hdd",
+      "quantity": 2,
+      "unitPrice": 125,
+      "total": 250,
+      "date": "2026-12-01",
+      "notes": "",
+      "createdAt": 1796135915727
+    },
+    {
+      "id": "wtx_mx3j6lxt_bspxwo",
+      "warehouseId": "wh_mx3hvhqp_9va8fg",
+      "type": "given_to",
+      "itemName": "بورده شحن بايوس",
+      "quantity": 5,
+      "unitPrice": 150,
+      "total": 750,
+      "date": "2026-11-30",
+      "notes": "",
+      "createdAt": 1796059046801
+    },
+    {
+      "id": "wtx_mx3j66bt_8y1tt8",
+      "warehouseId": "wh_mx3hvhqp_9va8fg",
+      "type": "taken_from",
+      "itemName": "كابل باور كيسه",
+      "quantity": 10,
+      "unitPrice": 1,
+      "total": 10,
+      "date": "2026-11-30",
+      "notes": "",
+      "createdAt": 1796059026569
+    },
+    {
+      "id": "wtx_mx3i60jg_m06txa",
+      "warehouseId": "wh_mx3hvhqp_9va8fg",
+      "type": "taken_from",
+      "itemName": "جهاز",
+      "quantity": 1,
+      "unitPrice": 1,
+      "total": 1,
+      "date": "2026-11-30",
+      "notes": "",
+      "createdAt": 1796057339452
+    },
+    {
+      "id": "wtx_mx3i5q9v_ml2jwi",
+      "warehouseId": "wh_mx3hvhqp_9va8fg",
+      "type": "taken_from",
+      "itemName": "بورده 46",
+      "quantity": 2,
+      "unitPrice": 1,
+      "total": 2,
+      "date": "2026-11-30",
+      "notes": "",
+      "createdAt": 1796057326147
+    },
+    {
+      "id": "wtx_mx3hxy7k_sarb37",
+      "warehouseId": "wh_mx3hvhqp_9va8fg",
+      "type": "taken_from",
+      "itemName": "باور سبلاي",
+      "quantity": 2,
+      "unitPrice": 100,
+      "total": 200,
+      "date": "2026-11-30",
+      "notes": "",
+      "createdAt": 1796056963184
+    },
+    {
+      "id": "wtx_mx3hwxg0_4vxc10",
+      "warehouseId": "wh_mx3hvhqp_9va8fg",
+      "type": "taken_from",
+      "itemName": "رمات ddr 3 2g",
+      "quantity": 3,
+      "unitPrice": 75,
+      "total": 225,
+      "date": "2026-11-30",
+      "notes": "",
+      "createdAt": 1796056915536
+    },
+    {
+      "id": "wtx_mx3glvwi_07y8ts",
+      "warehouseId": "wh_mwwm23cd_lse3pp",
+      "type": "given_to",
+      "itemName": "تاتش باد",
+      "quantity": 1,
+      "unitPrice": 150,
+      "total": 150,
+      "date": "2026-11-30",
+      "notes": "",
+      "createdAt": 1796054720706
+    },
+    {
+      "id": "wtx_mx3giv38_fjplvz",
+      "warehouseId": "wh_mwwm23cd_lse3pp",
+      "type": "given_to",
+      "itemName": "عيب اضاه",
+      "quantity": 1,
+      "unitPrice": 400,
+      "total": 400,
+      "date": "2026-11-30",
+      "notes": "",
+      "createdAt": 1796054579684
+    },
+    {
+      "id": "wtx_mx3gigg3_p4wso2",
+      "warehouseId": "wh_mwwm23cd_lse3pp",
+      "type": "given_to",
+      "itemName": "نسخه",
+      "quantity": 2,
+      "unitPrice": 100,
+      "total": 200,
+      "date": "2026-11-30",
+      "notes": "",
+      "createdAt": 1796054560707
+    },
+    {
+      "id": "wtx_mx3cgkk8_0fto6l",
+      "warehouseId": "wh_mwwm23cd_lse3pp",
+      "type": "given_to",
+      "itemName": "هرد 500 hdd",
+      "quantity": 1,
+      "unitPrice": 550,
+      "total": 550,
+      "date": "2026-11-30",
+      "notes": "",
+      "createdAt": 1796047754264
+    },
+    {
+      "id": "wtx_mwwm1435_c428d9",
+      "warehouseId": "wh_mwwlucfk_rml4bk",
+      "type": "given_to",
+      "itemName": "تصليح دايره شحن",
+      "quantity": 1,
+      "unitPrice": 850,
+      "total": 850,
+      "date": "2026-11-25",
+      "notes": "",
+      "createdAt": 1795640566001
+    },
+    {
+      "id": "wtx_mwwm0tnr_7dxlgi",
+      "warehouseId": "wh_mwwlucfk_rml4bk",
+      "type": "given_to",
+      "itemName": "تصليح بطاريه",
+      "quantity": 5,
+      "unitPrice": 200,
+      "total": 1000,
+      "date": "2026-11-25",
+      "notes": "",
+      "createdAt": 1795640552487
+    }
+  ],
+  "customers": [],
+  "parts": [],
+  "income": [
+    {
+      "id": "inc_mx7sjzu0_hm3ydy",
+      "description": "استلام تذكرة ELG-1028 (عبدالله - اتش بي)",
+      "amount": 4300,
+      "date": "2026-12-03",
+      "paymentMethod": "نقدي",
+      "createdAt": 1796316652584
+    },
+    {
+      "id": "inc_mx6xaow6_nuryxk",
+      "description": "استلام تذكرة ELG-1040 (ام ياسين - ليمود)",
+      "amount": 550,
+      "date": "2026-12-03",
+      "paymentMethod": "نقدي",
+      "createdAt": 1796264150406
+    },
+    {
+      "id": "inc_mx6x9kbd_33g4ae",
+      "description": "استلام تذكرة ELG-1046 (سما - كورسل)",
+      "amount": 75,
+      "date": "2026-12-03",
+      "paymentMethod": "نقدي",
+      "createdAt": 1796264097817
+    },
+    {
+      "id": "inc_mx6rvics_isjjtf",
+      "description": "بركه",
+      "amount": 5,
+      "date": "2026-12-03",
+      "paymentMethod": "نقدي",
+      "createdAt": 1796255044012
+    },
+    {
+      "id": "inc_mx6pqdu3_d6ceb3",
+      "description": "استلام تذكرة ELG-1049 (سما - ديل)",
+      "amount": 140,
+      "date": "2026-12-03",
+      "paymentMethod": "نقدي",
+      "createdAt": 1796251445643
+    },
+    {
+      "id": "inc_mx6dqhs6_6izfud",
+      "description": "استلام تذكرة ELG-1044 (سامح محمد - اتش بي)",
+      "amount": 400,
+      "date": "2026-12-02",
+      "paymentMethod": "نقدي",
+      "createdAt": 1796231295366
+    },
+    {
+      "id": "inc_mx637yfw_j60kfn",
+      "description": "استلام تذكرة ELG-1025 (فهد محمد سعيد - اتش بي)",
+      "amount": 1200,
+      "date": "2026-12-02",
+      "paymentMethod": "نقدي",
+      "createdAt": 1796213634332
+    },
+    {
+      "id": "inc_mx61yav8_ntmg8v",
+      "description": "استلام تذكرة ELG-1029 (دكتور محمد - اتش بي)",
+      "amount": 750,
+      "date": "2026-12-02",
+      "paymentMethod": "نقدي",
+      "createdAt": 1796211504260
+    },
+    {
+      "id": "inc_mx3gkvz3_b5mr3z",
+      "description": "تصليح كيسه",
+      "amount": 125,
+      "date": "2026-11-30",
+      "paymentMethod": "نقدي",
+      "createdAt": 1796054674143
+    },
+    {
+      "id": "inc_mx3cfci3_jmt34r",
+      "description": "استلام تذكرة ELG-1042 (هاجر - اتش بي)",
+      "amount": 700,
+      "date": "2026-11-30",
+      "paymentMethod": "نقدي",
+      "createdAt": 1796047697163
+    },
+    {
+      "id": "inc_mx3bu03p_5fkf1m",
+      "description": "رفع هلس هرد",
+      "amount": 100,
+      "date": "2026-11-30",
+      "paymentMethod": "نقدي",
+      "createdAt": 1796046701317
+    },
+    {
+      "id": "inc_mx35uy5j_uhgnuz",
+      "description": "استلام تذكرة ELG-1039 (محمد - ديل)",
+      "amount": 1950,
+      "date": "2026-11-30",
+      "paymentMethod": "نقدي",
+      "createdAt": 1796036667751
+    },
+    {
+      "id": "inc_mx2bmfos_bsl77p",
+      "description": "استلام تذكرة ELG-1038 (محمد - اتش بي)",
+      "amount": 1300,
+      "date": "2026-11-29",
+      "paymentMethod": "نقدي",
+      "createdAt": 1795985882092
+    },
+    {
+      "id": "inc_mx25qvha_fin7b6",
+      "description": "كابل لابتوب",
+      "amount": 75,
+      "date": "2026-11-29",
+      "paymentMethod": "نقدي",
+      "createdAt": 1795976011486
+    },
+    {
+      "id": "inc_mx25qe47_85gp0u",
+      "description": "اوفيس",
+      "amount": 50,
+      "date": "2026-11-29",
+      "paymentMethod": "نقدي",
+      "createdAt": 1795975988983
+    },
+    {
+      "id": "inc_mx23i23b_6d9wj9",
+      "description": "تحميل",
+      "amount": 50,
+      "date": "2026-11-29",
+      "paymentMethod": "نقدي",
+      "createdAt": 1795972240919
+    },
+    {
+      "id": "inc_mx23hrvq_tfyl00",
+      "description": "كبل + شاحن لابتوب",
+      "amount": 225,
+      "date": "2026-11-29",
+      "paymentMethod": "نقدي",
+      "createdAt": 1795972227686
+    },
+    {
+      "id": "inc_mx0vjoat_qdosrx",
+      "description": "استلام تذكرة ELG-1037 (احمد - اتش بي)",
+      "amount": 1700,
+      "date": "2026-11-28",
+      "paymentMethod": "نقدي",
+      "createdAt": 1795898413253
+    },
+    {
+      "id": "inc_mx0qnajp_oikmqf",
+      "description": "استلام تذكرة ELG-1036 (كرولز - اتش بي)",
+      "amount": 150,
+      "date": "2026-11-28",
+      "paymentMethod": "نقدي",
+      "createdAt": 1795890183973
+    },
+    {
+      "id": "inc_mx0pes5j_gi3r2p",
+      "description": "استلام تذكرة ELG-1034 (هنادي عبدالله - اتش بي)",
+      "amount": 45,
+      "date": "2026-11-28",
+      "paymentMethod": "نقدي",
+      "createdAt": 1795888107271
+    },
+    {
+      "id": "inc_mx0o5v4n_uq3ye8",
+      "description": "استلام تذكرة ELG-1033 (حسام محمد - ديل)",
+      "amount": 1250,
+      "date": "2026-11-28",
+      "paymentMethod": "نقدي",
+      "createdAt": 1795886011607
+    },
+    {
+      "id": "inc_mx0ncb96_us9us8",
+      "description": "استلام تذكرة ELG-1032 (محمد - اسير)",
+      "amount": 250,
+      "date": "2026-11-28",
+      "paymentMethod": "نقدي",
+      "createdAt": 1795884632826
+    },
+    {
+      "id": "inc_mx0navih_aip21d",
+      "description": "استلام تذكرة ELG-1030 (شيماء - اتش بي)",
+      "amount": 75,
+      "date": "2026-11-28",
+      "paymentMethod": "نقدي",
+      "createdAt": 1795884565769
+    },
+    {
+      "id": "inc_mx0fjmld_1plljg",
+      "description": "كابل شحن",
+      "amount": 75,
+      "date": "2026-11-26",
+      "paymentMethod": "نقدي",
+      "createdAt": 1795871537185
+    },
+    {
+      "id": "inc_mwxseqfp_7hhjf6",
+      "description": "استلام تذكرة ELG-1026 (حاتم دبور - لينوفو)",
+      "amount": 800,
+      "date": "2026-11-26",
+      "paymentMethod": "نقدي",
+      "createdAt": 1795711745365
+    },
+    {
+      "id": "inc_mwx4mpx4_v0xdyr",
+      "description": "استلام تذكرة ELG-1027 (حمدي سيد - اتش بي)",
+      "amount": 150,
+      "date": "2026-11-26",
+      "paymentMethod": "نقدي",
+      "createdAt": 1795671807160
+    },
+    {
+      "id": "inc_mwwk95nj_h2g4er",
+      "description": "استلام تذكرة ELG-1005 (احمد جسار - ديل)",
+      "amount": 1000,
+      "date": "2026-11-25",
+      "paymentMethod": "نقدي",
+      "createdAt": 1795637582049
+    },
+    {
+      "id": "inc_mwwdnply_itxuze",
+      "description": "تصليح بطاريه توشيبا",
+      "amount": 100,
+      "date": "2026-11-25",
+      "paymentMethod": "نقدي",
+      "createdAt": 1795626503782
+    },
+    {
+      "id": "inc_mwwai8hu_qlrz1v",
+      "description": "كيبورد",
+      "amount": 140,
+      "date": "2026-11-25",
+      "paymentMethod": "نقدي",
+      "createdAt": 1795621209476
+    },
+    {
+      "id": "inc_mwwahva3_560cuy",
+      "description": "استلام تذكرة ELG-1002 (دكتوره اسماء - ديل)",
+      "amount": 650,
+      "date": "2026-11-25",
+      "paymentMethod": "نقدي",
+      "createdAt": 1795621192348
+    },
+    {
+      "id": "inc_mwv8psup_624z7s",
+      "description": "استلام تذكرة ELG-1001 (محمد طارق - لينوفو)",
+      "amount": 150,
+      "date": "2026-11-25",
+      "paymentMethod": "نقدي",
+      "createdAt": 1795557737041
+    },
+    {
+      "id": "inc_mwv7jxg6_f72nuq",
+      "description": "استلام تذكرة ELG-1008 (محمد سوداني - اتش بي)",
+      "amount": 1450,
+      "date": "2026-11-24",
+      "paymentMethod": "نقدي",
+      "createdAt": 1795555783446
+    },
+    {
+      "id": "inc_mwv5am0j_sq0mnm",
+      "description": "استلام تذكرة ELG-1006 (محمود قاضي - ديل)",
+      "amount": 100,
+      "date": "2026-11-24",
+      "paymentMethod": "نقدي",
+      "createdAt": 1795551989491
+    },
+    {
+      "id": "inc_mwv34nqs_mnar8e",
+      "description": "بيع لابتوب ديل",
+      "amount": 7500,
+      "date": "2026-11-24",
+      "paymentMethod": "نقدي",
+      "createdAt": 1795548352564
+    },
+    {
+      "id": "inc_mwv2mm6f_j0v7xs",
+      "description": "شاحن  باور لابتوب",
+      "amount": 75,
+      "date": "2026-11-24",
+      "paymentMethod": "نقدي",
+      "createdAt": 1795547510728
+    },
+    {
+      "id": "inc_mwuxcxr7_hdwbax",
+      "description": "كيسه",
+      "amount": 270,
+      "date": "2026-11-24",
+      "paymentMethod": "نقدي",
+      "createdAt": 1795538661091
+    },
+    {
+      "id": "inc_mwuxclbg_i7iund",
+      "description": "زبون",
+      "amount": 1120,
+      "date": "2026-11-24",
+      "paymentMethod": "نقدي",
+      "createdAt": 1795538644972
+    }
+  ],
+  "expenses": [
+    {
+      "id": "exp_mx7rl9pf_om924e",
+      "description": "مايه",
+      "amount": 30,
+      "date": "2026-12-03",
+      "category": "أخرى",
+      "createdAt": 1796315032419
+    },
+    {
+      "id": "exp_mx6rt8hh_l0yp3f",
+      "description": "سجاير",
+      "amount": 100,
+      "date": "2026-12-03",
+      "category": "أخرى",
+      "createdAt": 1796254937909
+    },
+    {
+      "id": "exp_mx6prse1_c4h8d6",
+      "description": "قهوه",
+      "amount": 250,
+      "date": "2026-12-03",
+      "category": "أخرى",
+      "createdAt": 1796251511161
+    },
+    {
+      "id": "exp_mx6prim9_28to82",
+      "description": "قهوه",
+      "amount": 55,
+      "date": "2026-12-03",
+      "category": "أخرى",
+      "createdAt": 1796251498497
+    },
+    {
+      "id": "exp_mx6pr9vs_n57wgh",
+      "description": "اكل لي محمود",
+      "amount": 15,
+      "date": "2026-12-03",
+      "category": "أخرى",
+      "createdAt": 1796251487176
+    },
+    {
+      "id": "exp_mx6pqs6b_2ozlva",
+      "description": "سجاير",
+      "amount": 120,
+      "date": "2026-12-03",
+      "category": "أخرى",
+      "createdAt": 1796251464227
+    },
+    {
+      "id": "exp_mx4swwcw_iaw8x4",
+      "description": "سجاير",
+      "amount": 115,
+      "date": "2026-12-01",
+      "category": "أخرى",
+      "createdAt": 1796135856080
+    },
+    {
+      "id": "exp_mx3h41b8_72csqf",
+      "description": "قهوه",
+      "amount": 110,
+      "date": "2026-11-30",
+      "category": "أخرى",
+      "createdAt": 1796055567524
+    },
+    {
+      "id": "exp_mx3gmm3t_01rfwl",
+      "description": "قهوه",
+      "amount": 40,
+      "date": "2026-11-30",
+      "category": "أخرى",
+      "createdAt": 1796054754665
+    },
+    {
+      "id": "exp_mx3citvq_caukst",
+      "description": "محمود",
+      "amount": 30,
+      "date": "2026-11-30",
+      "category": "أخرى",
+      "createdAt": 1796047859654
+    },
+    {
+      "id": "exp_mx3ci3x3_vzxrrs",
+      "description": "سجاير",
+      "amount": 120,
+      "date": "2026-11-30",
+      "category": "أخرى",
+      "createdAt": 1796047826007
+    },
+    {
+      "id": "exp_mx38i0n2_1c2anb",
+      "description": "تبرع",
+      "amount": 20,
+      "date": "2026-11-30",
+      "category": "أخرى",
+      "createdAt": 1796041103294
+    },
+    {
+      "id": "exp_mx368yli_2wtubl",
+      "description": "محمود",
+      "amount": 30,
+      "date": "2026-11-30",
+      "category": "شراء قطع",
+      "createdAt": 1796037321510
+    },
+    {
+      "id": "exp_mx35tjnk_lfgmm6",
+      "description": "قهوه",
+      "amount": 80,
+      "date": "2026-11-29",
+      "category": "أخرى",
+      "createdAt": 1796036602304
+    },
+    {
+      "id": "exp_mx2cfq8i_vzru22",
+      "description": "قهوه",
+      "amount": 110,
+      "date": "2026-11-29",
+      "category": "أخرى",
+      "createdAt": 1795987248786
+    },
+    {
+      "id": "exp_mx23y4ly_dqpeca",
+      "description": "تبرع",
+      "amount": 10,
+      "date": "2026-11-29",
+      "category": "شراء قطع",
+      "createdAt": 1795972990678
+    },
+    {
+      "id": "exp_mx23h4jp_jc63wv",
+      "description": "تبرع",
+      "amount": 40,
+      "date": "2026-11-29",
+      "category": "شراء قطع",
+      "createdAt": 1795972197445
+    },
+    {
+      "id": "exp_mx23gshl_bk11uw",
+      "description": "كرت كهربا",
+      "amount": 200,
+      "date": "2026-11-29",
+      "category": "كهرباء ومياه",
+      "createdAt": 1795972181817
+    },
+    {
+      "id": "exp_mx23gf38_s6cxa4",
+      "description": "سجاير",
+      "amount": 120,
+      "date": "2026-11-29",
+      "category": "أخرى",
+      "createdAt": 1795972164452
+    },
+    {
+      "id": "exp_mx0py39z_rzplh2",
+      "description": "تبرع",
+      "amount": 10,
+      "date": "2026-11-28",
+      "category": "أخرى",
+      "createdAt": 1795889008151
+    },
+    {
+      "id": "exp_mx0ndmv6_5brql2",
+      "description": "سجاير",
+      "amount": 120,
+      "date": "2026-11-28",
+      "category": "أخرى",
+      "createdAt": 1795884694530
+    },
+    {
+      "id": "exp_mx0nd7i0_pl559k",
+      "description": "مايه",
+      "amount": 10,
+      "date": "2026-11-28",
+      "category": "أخرى",
+      "createdAt": 1795884674617
+    },
+    {
+      "id": "exp_mx0ncypf_yr6che",
+      "description": "خصم من لاب توب",
+      "amount": 5,
+      "date": "2026-11-28",
+      "category": "أخرى",
+      "createdAt": 1795884663219
+    },
+    {
+      "id": "exp_mx0fk3t4_q2xi8s",
+      "description": "سجاير لي محمود",
+      "amount": 10,
+      "date": "2026-11-28",
+      "category": "شراء قطع",
+      "createdAt": 1795871559496
+    },
+    {
+      "id": "exp_mwxsg9cr_l8o6nu",
+      "description": "محمود حازم شحاته 😂",
+      "amount": 50,
+      "date": "2026-11-26",
+      "category": "أخرى",
+      "createdAt": 1795711816539
+    },
+    {
+      "id": "exp_mwxsf4ub_2to2em",
+      "description": "سجاير",
+      "amount": 115,
+      "date": "2026-11-26",
+      "category": "أخرى",
+      "createdAt": 1795711764035
+    },
+    {
+      "id": "exp_mwxp9kmr_s8tyn4",
+      "description": "اوردر ادنها لي عم عشور",
+      "amount": 50,
+      "date": "2026-11-26",
+      "category": "أخرى",
+      "createdAt": 1795706465715
+    },
+    {
+      "id": "exp_mwx18y3o_6al8ft",
+      "description": "سجاير",
+      "amount": 120,
+      "date": "2026-11-26",
+      "category": "أخرى",
+      "createdAt": 1795666125732
+    },
+    {
+      "id": "exp_mwwtgr4h_bqhufq",
+      "description": "حجره",
+      "amount": 40,
+      "date": "2026-11-26",
+      "category": "إيجار",
+      "createdAt": 1795653053009
+    },
+    {
+      "id": "exp_mwwtgad5_kyctgw",
+      "description": "تبرع",
+      "amount": 10,
+      "date": "2026-11-26",
+      "category": "أخرى",
+      "createdAt": 1795653031289
+    },
+    {
+      "id": "exp_mwwtg26h_wpe61p",
+      "description": "قهوه",
+      "amount": 130,
+      "date": "2026-11-26",
+      "category": "أخرى",
+      "createdAt": 1795653020681
+    },
+    {
+      "id": "exp_mwwtfmnl_g3i9f2",
+      "description": "سجاير",
+      "amount": 230,
+      "date": "2026-11-26",
+      "category": "إيجار",
+      "createdAt": 1795653000561
+    },
+    {
+      "id": "exp_mwwtf12c_lx4pj1",
+      "description": "مايه",
+      "amount": 25,
+      "date": "2026-11-26",
+      "category": "أخرى",
+      "createdAt": 1795652972580
+    },
+    {
+      "id": "exp_mwwiwrjb_04d7yq",
+      "description": "تبرع",
+      "amount": 60,
+      "date": "2026-11-25",
+      "category": "إيجار",
+      "createdAt": 1795635324263
+    },
+    {
+      "id": "exp_mww8re3l_qvjkyn",
+      "description": "اوردر",
+      "amount": 750,
+      "date": "2026-11-25",
+      "category": "أخرى",
+      "createdAt": 1795618277409
+    },
+    {
+      "id": "exp_mwvbhx4l_17rlpk",
+      "description": "مايه",
+      "amount": 15,
+      "date": "2026-11-25",
+      "category": "أخرى",
+      "createdAt": 1795562408181
+    },
+    {
+      "id": "exp_mwv6hvpe_16w9gk",
+      "description": "قهوه",
+      "amount": 50,
+      "date": "2026-11-24",
+      "category": "أخرى",
+      "createdAt": 1795554008258
+    },
+    {
+      "id": "exp_mwv5qodz_0rhvlm",
+      "description": "علبه سجاير ملبورو",
+      "amount": 115,
+      "date": "2026-11-24",
+      "category": "إيجار",
+      "createdAt": 1795552739063
+    },
+    {
+      "id": "exp_mwv36ian_km0l38",
+      "description": "تبرع",
+      "amount": 40,
+      "date": "2026-11-24",
+      "category": "أخرى",
+      "createdAt": 1795548438815
+    },
+    {
+      "id": "exp_mwv1i35a_xx4b92",
+      "description": "منديل ناشفه",
+      "amount": 35,
+      "date": "2026-11-24",
+      "category": "أخرى",
+      "createdAt": 1795545619822
+    },
+    {
+      "id": "exp_mwv1hpye_w0jw60",
+      "description": "منديل مبلله",
+      "amount": 35,
+      "date": "2026-11-24",
+      "category": "أخرى",
+      "createdAt": 1795545602727
+    },
+    {
+      "id": "exp_mwuyf0gg_bjupnt",
+      "description": "فلوس علينا للراجل سوداني الي في وشنا",
+      "amount": 1000,
+      "date": "2026-11-24",
+      "category": "شراء قطع",
+      "createdAt": 1795540437520
+    },
+    {
+      "id": "exp_mwuy8oxy_zm05nx",
+      "description": "مياه",
+      "amount": 15,
+      "date": "2026-11-24",
+      "category": "إيجار",
+      "createdAt": 1795540142663
+    },
+    {
+      "id": "exp_mwuxbwxh_o3hj4n",
+      "description": "مندوب شحن اوردر لاباتوب",
+      "amount": 50,
+      "date": "2026-11-24",
+      "category": "أخرى",
+      "createdAt": 1795538613365
+    },
+    {
+      "id": "exp_mwuxbc5w_tf1pyw",
+      "description": "مندوب شحن امزون",
+      "amount": 270,
+      "date": "2026-11-24",
+      "category": "إيجار",
+      "createdAt": 1795538586452
+    },
+    {
+      "id": "exp_mwuxau3b_4z1rif",
+      "description": "شمعه",
+      "amount": 10,
+      "date": "2026-11-24",
+      "category": "أخرى",
+      "createdAt": 1795538563032
+    },
+    {
+      "id": "exp_mwuxafeh_dfhdd0",
+      "description": "علبه سجاير",
+      "amount": 120,
+      "date": "2026-11-24",
+      "category": "أخرى",
+      "createdAt": 1795538543993
+    }
+  ],
+  "advances": [
+    {
+      "id": "adv_mx6x6n6e_scd9wy",
+      "personName": "محمود حازم",
+      "amount": 200,
+      "date": "2026-12-03",
+      "status": "معلقة",
+      "notes": "شحاته لي و صحبي",
+      "createdAt": 1796263961558
+    },
+    {
+      "id": "adv_mx3h4v5r_61e32e",
+      "personName": "محمود حازم",
+      "amount": 30,
+      "date": "2026-11-30",
+      "status": "معلقة",
+      "notes": "3كوبايه شاي",
+      "createdAt": 1796055606207
+    },
+    {
+      "id": "adv_mx1uwwnj_sp1elc",
+      "personName": "محمود حازم",
+      "amount": 100,
+      "date": "2026-11-29",
+      "status": "معلقة",
+      "notes": "علاج لي اختي",
+      "createdAt": 1795957817167
+    }
+  ],
+  "inventory": [
+    {
+      "id": "inv_mwxz2lzg_0wmg29",
+      "cells": {
+        "category": "لينوفو",
+        "itemName": "",
+        "col_mwv754ny_7dbho2": "",
+        "qty": "صيني",
+        "col_mwv75j2y_ds27dt": "",
+        "col_mx6yqjgm_zwi9ti": "11"
+      },
+      "styles": {},
+      "date": "2026-11-26",
+      "createdAt": 1795722937036
+    },
+    {
+      "id": "inv_mx6ysdt7_dmq2sy",
+      "cells": {
+        "category": "هواوي",
+        "qty": "توكيل",
+        "col_mx6yqjgm_zwi9ti": "9"
+      },
+      "styles": {},
+      "date": "2026-12-03",
+      "createdAt": 1796266655467
+    },
+    {
+      "id": "inv_mx6ysfq4_4pc85b",
+      "cells": {
+        "category": "تكنو",
+        "qty": "صيني",
+        "col_mx6yqjgm_zwi9ti": "15"
+      },
+      "styles": {},
+      "date": "2026-12-03",
+      "createdAt": 1796266657948
+    },
+    {
+      "id": "inv_mx6yye1d_8twq2f",
+      "cells": {
+        "category": "هونر",
+        "qty": "اصلي",
+        "col_mx6yqjgm_zwi9ti": "13"
+      },
+      "styles": {},
+      "date": "2026-12-03",
+      "createdAt": 1796266935697
+    },
+    {
+      "id": "inv_mx6z1hyu_iehlj1",
+      "cells": {
+        "category": "انفنكس",
+        "qty": "صيني",
+        "col_mx6yqjgm_zwi9ti": "7"
+      },
+      "styles": {},
+      "date": "2026-12-03",
+      "createdAt": 1796267080758
+    },
+    {
+      "id": "inv_mx6z51ek_dcyevt",
+      "cells": {
+        "category": "هونر",
+        "qty": "صيني",
+        "col_mx6yqjgm_zwi9ti": "9"
+      },
+      "styles": {},
+      "date": "2026-12-03",
+      "createdAt": 1796267245916
+    },
+    {
+      "id": "inv_mx6z6gjn_lkc41d",
+      "cells": {
+        "category": "تكنو",
+        "qty": "توكيل",
+        "col_mx6yqjgm_zwi9ti": "12"
+      },
+      "styles": {},
+      "date": "2026-12-03",
+      "createdAt": 1796267312195
+    }
+  ],
+  "settings": {
+    "theme": "cobalt",
+    "mouseEffect": "laser",
+    "animationsEnabled": true,
+    "printWatermark": true,
+    "pinCode": "2845",
+    "shopPhone": "01016564907",
+    "shopAddress": "مركز Elgenius لصيانة الكمبيوتر واللابتوب",
+    "inventoryColumns": [
+      {
+        "id": "category",
+        "label": "نوع",
+        "type": "text",
+        "isCore": true
+      },
+      {
+        "id": "qty",
+        "label": "موديل",
+        "type": "number",
+        "isCore": true
+      },
+      {
+        "id": "col_mx6yqjgm_zwi9ti",
+        "label": "الكميه",
+        "type": "text"
+      }
+    ],
+    "inventorySheets": [
+      {
+        "id": "sheet_main",
+        "name": "الجرد الرئيسي",
+        "columns": [
+          {
+            "id": "category",
+            "label": "نوع",
+            "type": "text",
+            "isCore": true
+          },
+          {
+            "id": "qty",
+            "label": "موديل",
+            "type": "number",
+            "isCore": true
+          },
+          {
+            "id": "col_mx6yqjgm_zwi9ti",
+            "label": "الكميه",
+            "type": "text"
+          }
+        ],
+        "rows": [
+          {
+            "id": "inv_mwxz2lzg_0wmg29",
+            "cells": {
+              "category": "لينوفو",
+              "itemName": "",
+              "col_mwv754ny_7dbho2": "",
+              "qty": "صيني",
+              "col_mwv75j2y_ds27dt": "",
+              "col_mx6yqjgm_zwi9ti": "11"
+            },
+            "styles": {},
+            "date": "2026-11-26",
+            "createdAt": 1795722937036
+          },
+          {
+            "id": "inv_mx6ysdt7_dmq2sy",
+            "cells": {
+              "category": "هواوي",
+              "qty": "توكيل",
+              "col_mx6yqjgm_zwi9ti": "9"
+            },
+            "styles": {},
+            "date": "2026-12-03",
+            "createdAt": 1796266655467
+          },
+          {
+            "id": "inv_mx6ysfq4_4pc85b",
+            "cells": {
+              "category": "تكنو",
+              "qty": "صيني",
+              "col_mx6yqjgm_zwi9ti": "15"
+            },
+            "styles": {},
+            "date": "2026-12-03",
+            "createdAt": 1796266657948
+          },
+          {
+            "id": "inv_mx6yye1d_8twq2f",
+            "cells": {
+              "category": "هونر",
+              "qty": "اصلي",
+              "col_mx6yqjgm_zwi9ti": "13"
+            },
+            "styles": {},
+            "date": "2026-12-03",
+            "createdAt": 1796266935697
+          },
+          {
+            "id": "inv_mx6z1hyu_iehlj1",
+            "cells": {
+              "category": "انفنكس",
+              "qty": "صيني",
+              "col_mx6yqjgm_zwi9ti": "7"
+            },
+            "styles": {},
+            "date": "2026-12-03",
+            "createdAt": 1796267080758
+          },
+          {
+            "id": "inv_mx6z51ek_dcyevt",
+            "cells": {
+              "category": "هونر",
+              "qty": "صيني",
+              "col_mx6yqjgm_zwi9ti": "9"
+            },
+            "styles": {},
+            "date": "2026-12-03",
+            "createdAt": 1796267245916
+          },
+          {
+            "id": "inv_mx6z6gjn_lkc41d",
+            "cells": {
+              "category": "تكنو",
+              "qty": "توكيل",
+              "col_mx6yqjgm_zwi9ti": "12"
+            },
+            "styles": {},
+            "date": "2026-12-03",
+            "createdAt": 1796267312195
+          }
+        ]
+      }
+    ],
+    "activeInventorySheetId": "sheet_main",
+    "scratchCells": []
+  },
+  "_meta": {
+    "app": "Elgenius",
+    "version": "1.0",
+    "exportedAt": "2026-12-03T17:04:12.143Z"
+  }
+}
